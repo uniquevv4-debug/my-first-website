@@ -1,0 +1,11 @@
+# VS Code settings
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Personal notes
+notes.txt
