@@ -19,8 +19,8 @@ This project demonstrates:
 
 ## Author
 
-- **Name:** [Your Full Name]
-- **Roll Number:** [Your Roll Number]
+- **Name:** Universe Dhodari
+- **Roll Number:** 61
 
 ## Live Site
 
